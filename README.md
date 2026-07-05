@@ -61,3 +61,7 @@ John Doe
 
 ## sandbox
 https://codesandbox.io/p/github/jilopi/cv-optimiser/main
+
+## preuve capture w3c
+cature w3c css et html ./src/assets/capture
+les erreur qui reste sur html sont de ce que j'ai compris des erreur de syntaxe propre a vite.
