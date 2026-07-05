@@ -58,3 +58,6 @@ http://localhost:5173
 ## Auteur
 
 John Doe
+
+## sandbox
+https://codesandbox.io/p/github/jilopi/cv-optimiser/main
